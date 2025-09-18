@@ -6,7 +6,7 @@ import TopNavbar from "./Top-Navbar"
 import Navbar from "./Navbar"
 import HeroSection from "./HeroSection"
 import Features from "./Features"
-import Footer from "./footer"
+import Footer from "./Footer"
 
 export default function LandingPage() {
   const [showSplash, setShowSplash] = useState(true)
